@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>旧钟表铺 · The Old Clock Shop</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #241a10; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* 只读出来、不显示：读屏器会念的状态行。 */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="旧钟表铺：用鼠标点座钟、抽屉和窗台上的猫，帮老钟表匠让停了三年的座钟重新走起来"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
